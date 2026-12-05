@@ -1,0 +1,20 @@
+{
+  "name": "names_dataset",
+  "package": "names-dataset",
+  "version": "1.0.0",
+  "title": "مكتبة names_dataset — مكتبة names_dataset للغة APL للغة APL",
+  "description": "مكتبة names_dataset للغة APL. كلمات عربية للغة APL تلف حزمة names_dataset.",
+  "entry": "names_dataset_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "names-dataset"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "names_dataset"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-names_dataset"
+}
